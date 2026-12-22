@@ -172,3 +172,27 @@ body {
         min-width: 0;
     }
 }
+
+.legal {
+    position: fixed;
+    right: max(16px, env(safe-area-inset-right));
+    bottom: max(12px, env(safe-area-inset-bottom));
+    display: flex;
+    gap: 12px;
+    font: 12px/1 ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+
+.legal a {
+    padding: 6px 0;
+    color: rgba(255, 235, 220, 0.6);
+    text-underline-offset: 3px;
+}
+
+.legal a:hover {
+    color: rgb(255, 242, 232);
+}
+
+.legal a:focus-visible {
+    outline: 1px solid var(--marker);
+    outline-offset: 2px;
+}
